@@ -1,79 +1,58 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=O%C4%9Fuzhan%20SANCAR&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Mid.%20Full%20Stack%20Developer&descSize=18&descAlignY=55&textBg=false"/>
+# Merhaba, ben Oğuzhan 👋
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=Clean%20code.%20Real%20impact." alt="Typing introduction" />
-</p>
+**Software Developer | Web Technologies** · Manisa, Türkiye
 
-<p align="center">
-  <a href="https://komarev.com/ghpvc/?username=sancarhan">
-    <img src="https://komarev.com/ghpvc/?username=sancarhan&label=Profile%20views&color=00FFFF&style=flat-square" alt="sancarhan's profile views" />
-  </a>
-</p>
+Django ve React teknolojileriyle web uygulamaları geliştiriyorum. Front-end ve back-end tarafında aktif projeler ürettim; REST API, authentication, veritabanı yönetimi ve modern frontend mimarileri konularında deneyim sahibiyim. **React & Django odaklı junior backend / full-stack** pozisyonlarında gelişmeyi hedefliyorum.
 
-<!-- <img src="https://user-images.githubusercontent.com/74038190/219923809-b86dc415-a0c2-4a38-bc88-ad6cf06395a8.gif" alt="Banner" width="100%" /> -->
+## 🛠️ Teknolojiler
 
-## 📌 About Me
-- 👋 Hi, I'm Oğuzhan Sancar
-- I am a software developer who builds web applications using Django and React, actively delivering projects on both the front-end and back-end. I have hands-on experience with REST APIs, authentication systems, database management, and modern frontend architectures.
-- 🚀 I am currently focused on growing in React & Django–oriented Junior Backend / Full-Stack roles, continuously improving my skills and building scalable, clean, and user-friendly applications.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
+## 🚀 Projeler
 
-## 🧠 My Focus Areas
-- Full-Stack Web Development (React & Django)
-- REST API Design & Integration
-- Authentication & Authorization Systems
-- Modern Frontend Architecture
-- Backend Development with Django
-- Database Design & Management
-- Performance Optimization
-- Clean Code & Scalable Architecture
-- Open Source Contribution
-- Continuous Learning & Problem Solving
+| Proje | Açıklama | Teknolojiler |
+|-------|----------|--------------|
+| **React Car Rental** | Full stack araç kiralama platformu: JWT ile kimlik doğrulama, araç listeleme/detay, rezervasyon, ImageKit ile görsel yükleme | React (Vite), Node.js, Express, MongoDB |
+| **Vite-React E-commerce** | Ürün gösterimi, kategori filtreleme, React Router ile navigasyon, responsive tasarım (front-end + back-end) | React, Vite |
+| **Vite-React BlogWebSite** | Blog paylaşımı, kategori filtreleme, blog ekleme kısmında yapay zeka desteği | React, Vite, React Router |
+| **Django E-Ticaret** | Modüler Django mimarisi, medya dosyası yönetimi, front-end/back-end entegrasyonu | Django, SQLite |
+| **Netflix Clone – Authentication** | Kayıt/giriş sistemi, güçlü parola politikaları, yetkilendirme ve güvenli oturum yönetimi | Django |
+| **QuizApp – Eğitim Platformu** | Quiz tabanlı, video içeriklerle desteklenen eğitim platformu | Django, SQLite, HTML/CSS |
 
+> Proje linkleri için repolarıma göz atabilirsin: [github.com/sancarhan](https://github.com/sancarhan)
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://github.com/sancarhan">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=sancarhan&cache_seconds=7200&layout=compact&theme=highcontrast&border_radius=10" alt="sancarhan's GitHub Stats" />
-  </a>
-  <img src="https://streak-stats.demolab.com/?user=sancarhan&theme=highcontrast&hide_border=true&cache_seconds=86400" alt="sancarhan's GitHub Streak" width="49%" />
-</p>
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=sancarhan&theme=highcontrast&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Oğuzhan SANCAR's GitHub Trophies" />
-</p>
+## 🎓 Eğitim ve Sertifikalar
 
+- **Neos Yazılım Akademi**: Front-End & Back-End (2022–2023)
+- Mesleki Teknik Anadolu Lisesi: Web Tasarım (2013–2017)
+- Sertifikalar: Neos Yazılım Akademi Katılım Sertifikası, Yazılım Uzmanlığı Sertifikası
 
-## 🛠️ Languages & Tools
+## 📌 Şu An
 
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /></p>
+- 🔭 Django REST API ve full-stack mimari üzerine projeler geliştiriyorum
+- 💼 Junior backend / full-stack fırsatlarına açığım
+- 🌐 İngilizce: teknik dokümantasyon okuyup anlayabilecek seviye
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" alt="Vue.js" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+## 📊 GitHub İstatistikleri
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="Django" width="48" height="48" style="margin: 4px;" /></p>
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=sancarhan&show_icons=true&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sancarhan&layout=compact&theme=tokyonight)
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+## 📫 İletişim
 
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
-
-<p align="center">
-  <a href="https://github.com/sancarhan">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=sancarhan&langs_count=8&layout=compact&theme=highcontrast&border_radius=10" alt="Top Languages" />
-  </a>
-</p>
-
-## 🔗 Connect with Me
-<p align="left"> <a href="https://www.linkedin.com/in/o%C4%9Fuzhan-sancar-3295b31aa/" target="_blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=00FFFF" alt="Oğuzhan SANCAR's LinkedIn"/></a> <a href="mailto:sancarhanyazilim@gmail.com" target="_blank"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="Oğuzhan SANCAR's Email"/></a></p>
-
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" alt="Bottom Line" width="100%" />
-</div>
-
+[![E-posta](https://img.shields.io/badge/E--posta-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sancarhanyazilim@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](LINKEDIN_LINKIN)
