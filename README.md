@@ -22,6 +22,8 @@ Django ve React teknolojileriyle web uygulamaları geliştiriyorum. Front-end ve
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
+| **Kişisel Portfolyo** | Kendimi ve projelerimi tanıttığım kişisel web sitem · [Canlı site](https://portofoy.vercel.app/) | React, Vite |
+
 ## 🚀 Projeler
 
 | Proje | Açıklama | Teknolojiler |
